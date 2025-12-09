@@ -2,6 +2,7 @@
 
 _Get started using GitHub in less than an hour._
 
+
 ## Welcome
 
 People use GitHub to build some of the most advanced technologies in the world. Whether you’re visualizing data or building a new game, there’s a whole community and set of tools on GitHub that can help you do it even better. GitHub Skills’ “Introduction to GitHub” exercise guides you through everything you need to start contributing in less than an hour.
@@ -42,6 +43,6 @@ If the exercise isn't ready in 20 seconds, please check the [Actions](../../acti
 
 </details>
 
----
+---added the changes
 
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
